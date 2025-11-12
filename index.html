@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu Free Fire</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="key-area" class="key-area">
+    <h2>Nhập key:</h2>
+    <input type="text" id="key-input" placeholder="VD: 12c10-12345-1phút" autocomplete="off" />
+    <button id="btn-validate">Xác nhận Key</button>
+    <div id="log" class="log"></div>
+  </div>
+
+  <div id="menu" class="menu hidden">
+    <div class="menu-header">
+      <h2>Menu chức năng</h2>
+      <button id="btn-logout" title="Đăng xuất key">Đăng xuất</button>
+    </div>
+
+    <div class="status">
+      <p>Trạng thái key: <span id="key-status">OFFLINE</span></p>
+      <p>Thời gian còn lại: <span id="countdown">00:00:00</span></p>
+      <p>Thông tin máy:</p>
+      <ul>
+        <li>Pin: <span id="battery-status">Đang lấy...</span></li>
+        <li>Phiên bản: <span id="device-version">Không xác định</span></li>
+        <li>Tên máy: <span id="device-name">Không xác định</span></li>
+      </ul>
+    </div>
+
+    <div class="functions">
+      <h3>Chức năng</h3>
+      <label><input type="checkbox" data-func="aimbot" /> AIMBOT</label>
+      <label><input type="checkbox" data-func="aimlock" /> AIMLOCK</label>
+      <label><input type="checkbox" data-func="sensitivity" /> SENSITIVITY</label>
+      <label><input type="checkbox" data-func="nhay" /> NHẠY</label>
+      <label><input type="checkbox" data-func="pix_lo_dau" /> PIX LỐ ĐẦU</label>
+      <label><input type="checkbox" data-func="norecoil" /> NORECOIL</label>
+      <label><input type="checkbox" data-func="aim_ump" /> AIM UMP</label>
+      <label><input type="checkbox" data-func="aim_m1887" /> AIM M1887</label>
+      <label><input type="checkbox" data-func="aim_mp40" /> AIM MP40</label>
+    </div>
+
+    <div class="file-select">
+      <h3>Chọn tệp trong máy</h3>
+      <input type="file" id="file-input" multiple />
+    </div>
+
+    <button id="btn-open-game" class="btn-open-game">Mở Free Fire</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
